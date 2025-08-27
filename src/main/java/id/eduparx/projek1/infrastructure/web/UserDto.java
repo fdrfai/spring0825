@@ -3,6 +3,7 @@ package id.eduparx.projek1.infrastructure.web;
 import java.util.Set;
 
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
 
 public record UserDto (
     Long id,
@@ -16,7 +17,7 @@ public record UserDto (
     @NotBlank(message = "password wajib")
     String passwordHash,
 
-    @NotBlank(message = "role wajib")
+    @NotNull(message = "role wajib")
     Set<String> roles
     
 ){}

@@ -34,8 +34,6 @@ public class UserJpaEntity {
     @CollectionTable(name = "user_roles", joinColumns = @JoinColumn(name = "user_id"))
     @Column(name = "role")
     private Set<String> roles;
-    // constructor 2x
-    // setter getter
 
     public UserJpaEntity() {
     }
